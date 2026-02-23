@@ -1,0 +1,88 @@
+@use "../base/variables" as *;
+@use "../base/typography" as *;
+@use "../abstracts/mixins" as *;
+
+.reservation-page {
+  padding: 100px 0;
+}
+
+.reservation-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+
+  span {
+    color: $color-primary;
+    font-weight: bold;
+  }
+}
+
+.reservation-intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.reservation-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-md;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 14px;
+  border-radius: $spacing-xs;
+  border: 1px solid $color-grey;
+  font-size: 1rem;
+  background: $color-light;
+}
+
+.reservation-message {
+  width: 100%;
+  min-height: 140px;
+  padding: 14px;
+  border-radius: $spacing-xs;
+  border: 1px solid $color-grey;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.reservation-btn {
+  padding: 16px 0;
+  background: $color-primary;
+  color: $color-light;
+  border-radius: $spacing-xs;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background: $color-grey;
+  }
+}
+@include respond-to(mobile) {
+  .reservation-page {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reservation-title {
+    font-size: 2rem;
+  }
+}

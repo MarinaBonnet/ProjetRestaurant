@@ -1,0 +1,140 @@
+@use "../base/variables" as *;
+@use "../base/typography" as *;
+@use "../abstracts/mixins" as *;
+
+.event {
+  padding: 80px 0;
+}
+
+.container-newsletter {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  padding: $spacing-md;
+  background: #faf7f2;
+}
+
+.event .title {
+  font-size: 2.2rem;
+  margin-bottom: $spacing-sm;
+
+  span {
+    color: $color-primary;
+    font-weight: bold;
+  }
+}
+
+.event > p {
+  color: $color-grey;
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Liste des événements */
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin-bottom: 40px;
+}
+
+.event-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: $color-light;
+  padding: 18px 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.event-date {
+  font-size: 1.1rem;
+  color: $color-primary;
+  font-weight: bold;
+
+  strong {
+    font-size: 1.6rem;
+    display: block;
+    line-height: 1;
+  }
+}
+
+.event-list-item p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Texte newsletter */
+.newsletter-text {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: $color-grey;
+  font-size: 1.1rem;
+}
+
+/* Formulaire newsletter */
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: $spacing-sm;
+}
+
+.newsletter-form input {
+  padding: 14px 0;
+  width: 300px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.newsletter-btn {
+  padding: $spacing-sm $spacing-md;
+  background: $color-primary;
+  color: $color-light;
+  border-radius: $spacing-xs;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background: $color-hover;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@include respond-to(mobile) {
+  .event {
+    padding: 50px 0;
+  }
+
+  .event-list-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .newsletter-form {
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 10px;
+  }
+
+  .newsletter-form input,
+  .newsletter-btn {
+    width: 100%;
+  }
+}

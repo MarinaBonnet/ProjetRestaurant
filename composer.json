@@ -1,0 +1,15 @@
+{
+  "name": "marin/projet-restaurant",
+  "autoload": {
+    "psr-4": {
+      "ProjetRestaurant\\": "backend/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Marina Bonnet",
+      "email": "marinabpro302@gmail.com"
+    }
+  ],
+  "require": {}
+}

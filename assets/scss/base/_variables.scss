@@ -1,0 +1,50 @@
+// -----------------------------
+// 🎨 Couleurs
+// -----------------------------
+$color-primary: #8c6f3f;
+$color-dark: #383838;
+$color-light: #ffffff;
+$color-grey: #6f6f6f;
+$color-text: #383838;
+//background: #faf7f2
+$color-hover: #8e6f45;
+
+// -----------------------------
+// 🖋️ Typographies
+// -----------------------------
+$font-main: "Cabin", sans-serif;
+$font-deco: "Qwitcher Grypen", sans-serif;
+$font-slogan: "Fleur De Leah", cursive;
+
+// -----------------------------
+// 📏 Tailles
+// -----------------------------
+$font-base: 14px;
+$radius-small: 2px;
+
+// -----------------------------
+// 🧱 Layout
+// -----------------------------
+$container-width: 1150px;
+$container-small-width: 960px;
+
+// -----------------------------
+// ⏱️ Transitions
+// -----------------------------
+$transition-fast: 0.3s;
+
+// 📏 Échelle d’espacement (mobile-first)
+
+$spacing-xxs: 0.25rem; // 4px
+$spacing-xs: 0.5rem; // 8px
+$spacing-sm: 1rem; // 16px
+$spacing-md: 1.5rem; // 24px
+$spacing-lg: 2rem; // 32px
+$spacing-xl: 3rem; // 48px
+$spacing-xxl: 4rem; // 64px
+
+// 🟪 Radius
+
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;

@@ -1,0 +1,135 @@
+@use "../base/variables" as *;
+@use "../base/typography" as *;
+@use "../abstracts/mixins" as *;
+
+.menu-diamond-layout {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  margin-left: $spacing-sm;
+}
+
+/* Losange décoratif */
+.menu-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 35vw;
+  height: 35vw;
+  max-width: 500px;
+  max-height: 500px;
+  border: $spacing-xxs solid $color-primary;
+  background: rgba(176, 141, 87, 0.05);
+  transform: translate(-50%, -50%) rotate(45deg);
+  z-index: 0;
+}
+
+/* Conteneur flex */
+
+.menu-summary {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  z-index: 1;
+}
+.menu-summary > * {
+  flex: 0 0 calc(25% - 20px);
+  height: 200px;
+}
+
+/* Items */
+.menu-summary-item {
+  margin-bottom: 120px;
+  padding: $spacing-md;
+  padding-left: 190px;
+  background: $color-light;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  min-height: 150px;
+  position: relative;
+}
+
+/* Items pairs → alignés à droite */
+.menu-summary-item:nth-child(even) {
+  text-align: right;
+  padding-left: $spacing-md;
+  padding-right: 190px;
+}
+
+/* Image */
+.menu-summary-img {
+  width: 160px;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  object-fit: cover;
+  padding: $spacing-xs;
+}
+
+.menu-summary-item:nth-child(even) .menu-summary-img {
+  left: auto;
+  right: 0;
+}
+
+/* Prix */
+.menu-summary-price {
+  padding-top: $spacing-md;
+  width: 85px;
+  font-weight: bold;
+}
+
+.menu-summary-item:nth-child(even) .menu-summary-price {
+  margin-left: auto;
+}
+
+@include respond-to(mobile) {
+  .menu-center {
+    display: none;
+  }
+  .menu-diamond-layout {
+    margin: 0;
+  }
+  .menu-summary {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .menu-summary-item {
+    position: relative; // indispensable
+    padding: $spacing-md;
+    padding-top: 140px;
+    padding-left: $spacing-md; // reset
+    padding-right: $spacing-md; // reset
+    text-align: center;
+  }
+
+  .menu-summary-item:nth-child(even) {
+    text-align: center;
+    padding-left: $spacing-md;
+    padding-right: $spacing-md;
+  }
+
+  .menu-summary-img {
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .menu-summary-price {
+    margin-top: $spacing-sm;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: $spacing-md;
+    font-weight: bold;
+  }
+}

@@ -1,0 +1,15 @@
+FROM php:8.2-fpm
+
+# Installer les extensions PHP
+RUN docker-php-ext-install mysqli pdo pdo_mysql
+
+# Installer mhsendmail pour rediriger les emails vers Mailhog
+RUN apt-get update && apt-get install -y golang-go git \
+    && go install github.com/mailhog/mhsendmail@latest \
+    && cp /root/go/bin/mhsendmail /usr/local/bin/mhsendmail
+
+# Configurer PHP pour pointer vers Mailhog 
+RUN echo 'sendmail_path = "/usr/local/bin/mhsendmail --smtp-addr=mailhog_restaurant:1025"' \ 
+    > /usr/local/etc/php/conf.d/mailhog.ini
+
+WORKDIR /var/www/html

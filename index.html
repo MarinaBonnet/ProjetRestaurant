@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projet Restaurant</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400,600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" rel="stylesheet">
+  <script src="assets/api.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="topbar">
+      <!-- liens desktop -->
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="#AproposDe" class="menu-item">À propos</a>
+        <a href="#menu" class="menu-item">Menus</a>
+        <div class="logo">
+          <a href="#index.html" aria-current="page"><img src="assets/img/logo.png" alt="logo du restaurant" /></a>
+        </div>
+        <a href="#contact" class="menu-item">Contacts</a>
+        <a href="#reservation" class="menu-item menu-button">Réservation</a>
+      </nav>
+      <button class="burger" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <!-- ICI : menu mobile -->
+      <nav class="mobile-nav" aria-label="Navigation mobile">
+        <a href="#AproposDe">À propos</a>
+        <a href="#menu">Menus</a>
+        <a href="#contact">Contacts</a>
+        <a href="#reservation">Réservation</a>
+      </nav>
+    </div>
+    <!--Home Section-->
+    <div class="baseline">
+      <span class="welcome reveal-1">Bienvenue</span>
+      <strong class="restaurant-name reveal-2">Chez Marina </strong>
+      <span class="slogan reveal-3">Restaurant Bistronomique</span>
+    </div>
+  </header>
+  <div class="home-section">
+    <div class="container-small" id="AproposDe">
+      <div class="block block-left">
+        <div class="block-img">
+          <img src="assets/img/burger.jpg" alt="photo d'un hamburger" />
+        </div>
+        <div class="block-body">
+          <h2 class="title"><span>Découvrer</span> notre savoir faire</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
+            aliquam sapiente, consequuntur unde aperiam ex adipisci
+            consequatur illum alias impedit dignissimos aut minima autem!
+            Atque ut earum sapiente odit nesciunt.
+          </p>
+          <div class="more">
+            <a href="#chief">Voir plus</a>
+          </div>
+
+        </div>
+      </div>
+      <div class="block block-right reveal">
+        <div class="block-img">
+          <img src="assets/img/crusted-chicken.jpg" alt="photo d'un poulet pané" />
+        </div>
+        <div class="block-body">
+          <h2 class="title"><span>Découvrer</span> notre gastronomie</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
+            aliquam sapiente, consequuntur unde aperiam ex adipisci
+            consequatur illum alias impedit dignissimos aut minima autem!
+            Atque ut earum sapiente odit nesciunt.
+          </p>
+          <div class="more">
+            <a href="#chief">Voir plus</a>
+          </div>
+        </div>
+      </div>
+      <!--Menu bio-->
+      <div class="block block-center block-last">
+        <div class="block-body">
+          <h2 class="title"><span>Menu</span> certifier bio</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Recusandae officiis voluptatem, quod eligendi iusto enim pariatur
+            sapiente mollitia. Aliquam, qui libero! Explicabo natus ipsam,
+            quaerat inventore facilis nihil quae voluptatibus.
+          </p>
+        </div>
+      </div>
+      <nav class="list-menu" aria-label="Menu catégories">
+        <a href="#" class="active">Oeufs</a>
+        <a href="#">Porc</a>
+        <a href="#">Poulet</a>
+        <a href="#">Poisson</a>
+        <a href="#">Végétarien</a>
+      </nav>
+    </div>
+    <!--Menu losange-->
+    <div class="container">
+      <div class="menu-diamond-layout reveal">
+
+        <div class="menu-center"></div>
+
+        <div class="menu-summary" id="menu">
+
+          <div class="menu-summary-item">
+            <img src="assets/img/crusted-chicken-square.jpg" class="menu-summary-img" alt="">
+            <h3 class="menu-summary-title">Incroyable poulet en croute</h3>
+            <p>Lorem ipsum dolor sit amet…</p>
+            <div class="menu-summary-price">€20</div>
+          </div>
+
+          <div class="menu-summary-item">
+            <img src="assets/img/bobun-light-square.jpg" class="menu-summary-img" alt="">
+            <h3 class="menu-summary-title">Bobun léger et étrange</h3>
+            <p>Lorem ipsum dolor sit amet…</p>
+            <div class="menu-summary-price">€20</div>
+          </div>
+
+          <div class="menu-summary-item">
+            <img src="assets/img/poisson-square.jpg" class="menu-summary-img" alt="">
+            <h3 class="menu-summary-title">Pavé de Saumon aux petits légumes</h3>
+            <p>Lorem ipsum dolor sit amet…</p>
+            <div class="menu-summary-price">€20</div>
+          </div>
+
+          <div class="menu-summary-item">
+            <img src="assets/img/paella-square.jpg" class="menu-summary-img" alt="">
+            <h3 class="menu-summary-title">Paella Traditionnelle</h3>
+            <p>Lorem ipsum dolor sit amet…</p>
+            <div class="menu-summary-price">€20</div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!--Fin menu losange-->
+    <!--Chef section-->
+    <div class="block block-chief" id="chief">
+      <div class="block-img">
+        <img src="assets/img/photochef.jpg" alt="" />
+      </div>
+      <div class="block-body">
+        <h2 class="title">
+          <span>Chef</span> RENCONTRER NOTRE CHEF EXECUTIF , MARINA BONNET
+        </h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Praesentium aut quam quasi est fugit. Eveniet, quaerat aliquam!
+          Officia eaque quos, magni, nobis praesentium, placeat rerum porro
+          saepe voluptas impedit quas!
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi
+          perspiciatis expedita ab aliquam dolore quaerat, maxime libero eum
+          excepturi esse distinctio eveniet voluptate temporibus? Veniam nulla
+          animi accusamus temporibus sequi?<br>
+          <a class="recipe-link" href="recipe1.html">Recette offerte par votre chef</a>
+        </p>
+
+        <div class="more">
+          <a href="Menu.html">Voir plus</a>
+        </div>
+      </div>
+    </div>
+    <!--Fin chef section-->
+  </div>
+  </div>
+  </section>
+  <!--Fin section Home-->
+
+  <!--Section réservation-->
+  <section class="reservation-page" id="reservation">
+    <div class="container">
+      <h1 class="reservation-title">
+        <span>Réservation</span>
+      </h1>
+
+      <p class="reservation-intro">
+        Pour réserver une table, merci de remplir le formulaire ci‑dessous.
+        Nous vous confirmerons votre réservation dans les plus brefs délais.
+      </p>
+
+      <form class="reservation-form" action="/backend/public/reservation.php" method="POST">
+        <div class="form-grid">
+          <input type="text" name="fullname" placeholder="Votre nom complet" required>
+          <input type="email" name="email" placeholder="Votre email" required>
+          <input type="date" name="date" required>
+          <input type="time" name="time" required>
+          <select name="persons" required>
+            <option value="1">1 personne</option>
+            <option value="2">2 personnes</option>
+            <option value="3">3 personnes</option>
+            <option value="4">4 personnes</option>
+            <option value="5">5 personnes</option>
+          </select>
+        </div>
+
+        <textarea name="message" class="reservation-message"
+          placeholder="Message (allergies, demandes particulières...)"></textarea>
+
+        <button type="submit" class="reservation-btn">Réserver</button>
+      </form>
+    </div>
+  </section>
+  <!--Fin section réservation-->
+  <!--Newsletters événements-->
+  <section class="event">
+    <div class="container-newsletter">
+      <h2 class="title"><span>Nos évenements à venir</span> </h2>
+      <p>
+        Les dernières nouvelles et offres spéciales dans
+        votre restaurant.
+      </p>
+      <div class="event-list">
+        <div class="event-list-item">
+          <div class="event-date"><strong>12</strong> Décembre 2025</div>
+          <p>
+            Soirée Jazz au restaurant
+          </p>
+        </div>
+        <div class="event-list-item">
+          <div class="event-date"><strong>19</strong> Décembre 2025</div>
+          <p>
+            Soirée raclette au restaurant
+          </p>
+        </div>
+        <div class="event-list-item">
+          <div class="event-date"><strong>27</strong> Décembre 2025</div>
+          <p>
+            Soirée fondue au restaurant
+          </p>
+        </div>
+      </div>
+      <p class="newsletter-text"> Recevez nos actualités, directement dans votre boîte mail. </p>
+      <form class="newsletter-form" action="/backend/public/newsletter.php" method="POST">
+        <label for="email_news" class="sr-only">Adresse email</label>
+        <input type="email" name="email_news" id="email_news" placeholder="Votre adresse email" required>
+        <button type="submit" class="newsletter-btn">S'inscrire</button>
+      </form>
+    </div>
+  </section>
+  <!--Fin section Newsletter événements-->
+  <!-- Footer Map-->
+  <!-- Section Carte Google Maps -->
+  <section class="map-section">
+    <!--Titre invisible technique SEO visible par google et lecteur d'écran -->
+    <h2 class="visually-hidden">Localisation du restaurant</h2>
+
+    <div class="map-wrapper">
+      <iframe class="map" title="Localisation du restaurant Passage Secret Bordeaux"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5657.965584008519!2d-0.5845834314823372!3d44.84228379503858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd552799b2d35a1d%3A0xa7a417ff83366f78!2sPassage%20Secret%20Bordeaux%20Restaurant!5e0!3m2!1sfr!2sfr!4v1756318860752!5m2!1sfr!2sfr"
+        loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer reveal">
+    <div class="container-footer">
+
+      <div class="footer-columns">
+
+        <!-- Colonne 1 : Présentation -->
+        <div class="footer-column">
+          <h3 class="footer-title">Restaurant Passage Secret</h3>
+          <p>
+            Découvrez une cuisine raffinée dans un cadre chaleureux au cœur de Bordeaux.
+            Produits frais, ambiance élégante et service attentionné vous attendent.
+          </p>
+        </div>
+
+        <!-- Colonne 2 : Contact -->
+        <div class="footer-column" id="contact">
+          <h3 class="footer-title">Contact</h3>
+
+          <address>
+            123 Rue de la Gastronomie<br>
+            33000 Bordeaux, France<br>
+            Téléphone : <a href="tel:+33123456789">+33 1 23 45 67 89</a><br>
+            Email : <a href="mailto:contact@restaurant.com">contact@restaurant.com</a>
+
+          </address>
+        </div>
+
+        <!-- Colonne 3 : Horaires -->
+        <div class="footer-column">
+          <h3 class="footer-title">Heures d'ouverture</h3>
+          <ul>
+            <li>Lundi - Vendredi : 12h00 – 22h00</li>
+            <li>Samedi : 12h00 – 23h00</li>
+            <li>Dimanche : Fermé</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <!-- Colonne 4 : Liens légaux -->
+    <div class="footer-column">
+      <h3 class="footer-title">Informations</h3>
+      <ul class="footer-links">
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+        <li><a href="../backend/unsubscribe.php">Se désinscrire de la newsletter</a></li>
+
+      </ul>
+    </div>
+
+    <div class="footer-credits">
+      © 2025 Passage Secret Bordeaux. Tous droits réservés.
+    </div>
+  </footer>
+
+  <!-- Fin Footer Map-->
+</body>
+
+</html>

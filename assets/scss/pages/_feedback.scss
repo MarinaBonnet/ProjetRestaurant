@@ -1,0 +1,93 @@
+@use "../base/variables" as *;
+@use "../base/typography" as *;
+@use "../abstracts/mixins" as *;
+
+// ---------------------------------------------
+// Pages de confirmation (newsletter / unsubscribe / réservation)
+// ---------------------------------------------
+
+.page-feedback {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #faf7f2;
+  padding: 20px;
+
+  .feedback-container {
+    background: $color-light;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    animation: fadeIn 0.6s ease-out;
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: $color-text;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      color: $color-grey;
+    }
+
+    .btn-retour {
+      display: inline-block;
+      padding: 12px 25px;
+      background: $color-primary;
+      color: $color-light;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.3s ease;
+
+      &:hover {
+        background: $color-hover;
+      }
+    }
+  }
+}
+
+// Animation
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// ---------------------------------------------
+// Responsive mobile
+// ---------------------------------------------
+@media (max-width: 600px) {
+  .page-feedback {
+    padding: 10px;
+
+    .feedback-container {
+      padding: 25px 20px;
+      border-radius: 10px;
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .btn-retour {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+      }
+    }
+  }
+}
